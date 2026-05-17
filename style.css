@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --Blue-950main-BG: hsl(217, 54%, 11%);
+  --Blue-900card-BG: hsl(216, 50%, 16%);
+  --Blue-800-line: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: var(--Blue-950main-BG);
+  color: var(--White);
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  margin: 20px auto;
+  padding: 24px;
+  background-color: var(--Blue-900card-BG);
+  border-radius: 21px;
+  width: 350px;
+  height: 570px;
+}
+
+.img-container .equilibrium {
+  max-width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.img-container {
+  margin-block-end: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.img-container .background {
+  position: absolute;
+  background-color: hsl(178, 100%, 50%, 0.5);
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s;
+  border-radius: 8px;
+}
+
+.img-container .background img {
+  top: 50%;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.img-container:hover .background {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.content h1 {
+  font-size: 1.5rem;
+  margin-block-end: 10px;
+}
+
+.content h1:hover {
+  color: var(--Cyan-400);
+  cursor: pointer;
+}
+
+.content .description {
+  color: var(--Blue-500);
+  line-height: 1.3;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-start: 20px;
+  border-bottom: 1px solid var(--Blue-800-line);
+}
+
+.diamond {
+  color: var(--Cyan-400);
+  font-size: 1.1rem;
+}
+
+.price-container > div {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  margin-block-end: 15px;
+}
+
+.countdown {
+  color: var(--Blue-500);
+}
+
+.avatar-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-block-start: 20px;
+}
+
+.avatar-container img {
+  max-width: 12%;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+}
+
+.avatar-container p {
+  color: var(--Blue-500);
+}
+
+.avatar-container span {
+  color: var(--White);
+}
+
+.avatar-container span:hover {
+  color: var(--Cyan-400);
+  cursor: pointer;
+}
+
+@media screen and (max-width: 540px) {
+  .container {
+    width: 320px;
+    height: 540px;
+  }
+
+  .avatar-container p {
+    font-size: 0.875rem;
+  }
+
+  .countdown {
+    font-size: 1rem;
+  }
+
+  .diamond {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .content h1{
+    font-size: 1.3rem;
+  }
+}
